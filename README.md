@@ -108,7 +108,7 @@ DNFs) that the model can't see from pre-race-style features alone.
 - FastF1 occasionally fails to fetch a session (network or upstream issues);
   failed loads are skipped with a warning rather than aborting the pipeline.
 
-<<img width="1820" height="700" alt="diagnostics" src="https://github.com/user-attachments/assets/cdcf593b-a993-46ee-9aa1-15b67951c925" />
+<img width="1820" height="700" alt="diagnostics" src="https://github.com/user-attachments/assets/cdcf593b-a993-46ee-9aa1-15b67951c925" />
 
 <img width="1120" height="840" alt="image" src="https://github.com/user-attachments/assets/8f19dfab-eb5e-4a24-a3ea-b0b463107426" />
 
